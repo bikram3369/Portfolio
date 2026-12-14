@@ -49,7 +49,7 @@ import cmLogo from './assets/work_logo/cm.png';
 import cmLogo1 from './assets/work_logo/expense.jpg';
 import cmLogo2 from './assets/work_logo/lms.jpeg';
 import cmLogo3 from './assets/work_logo/law app.png';
-import cmLogo4 from './assets/work_logo/Docotr Control.png';
+import cmLogo4 from './assets/work_logo/Doctor Control.png';
 
 
 
