@@ -49,7 +49,7 @@ import cmLogo from './assets/work_logo/cm.png';
 import cmLogo1 from './assets/work_logo/expense.jpg';
 import cmLogo2 from './assets/work_logo/lms.jpeg';
 import cmLogo3 from './assets/work_logo/law app.png';
-import cmLogo3 from './assets/work_logo/Docotr Control.png';
+import cmLogo4 from './assets/work_logo/Docotr Control.png';
 
 
 
@@ -228,7 +228,7 @@ export const SkillsInfo = [
   title: "Doctor Control",
   description:
     "A comprehensive healthcare management platform designed to streamline interactions between patients, doctors, and clinics. The platform enables clinic management, doctor onboarding, appointment scheduling, patient queue management, and digital prescriptions. Doctors can manage appointments across multiple clinics, access patient records, and conduct consultations efficiently. Built with a scalable modular architecture, the system uses secure authentication, role-based access control, Redis caching, and PostgreSQL to deliver a reliable healthcare management experience.",
-  image: cmLogo,
+  image: cmLogo4,
   tags: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "Redis", "Docker","TypeScript"],
   github: "https://github.com/bikram3369/Doctor-control",
   webapp: "https://doctor-control-ten.vercel.app/",
@@ -238,7 +238,7 @@ export const SkillsInfo = [
   title: "LexConnect – Legal Application",
   description:
     "A legal services platform designed to bridge the gap between clients and legal professionals. LexConnect aims to simplify access to legal assistance through an organized digital platform where users can connect with legal experts, explore legal services, and manage their legal requirements. The application focuses on providing an accessible and user-friendly experience for both clients and legal professionals.",
-  image: cmLogo2,
+  image: cmLogo3,
   tags: ["React.js", "Node.js", "MongoDB", "Express.js", "JavaScript"],
   github: "",
   webapp: "https://lucid-youth-production-2b24.up.railway.app/",
